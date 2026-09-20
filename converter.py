@@ -14,7 +14,8 @@ import re, os, csv
 #    pass
 
 current_folder = os.path.dirname(os.path.abspath(__file__))
-ortho_file_path = os.path.join(current_folder, os.path.join("static", "ortho.txt"))
+ortho_file_path_sgh = os.path.join(current_folder, os.path.join("static", "ortho_sgh.txt"))
+ortho_file_path_wakh = os.path.join(current_folder, os.path.join("static", "ortho_wakh.txt"))
 ortho_table_path = os.path.join(current_folder, os.path.join("static", "ortho_table.csv"))
 
 problem_symbols = ("gamma", "gh", "j", "sh")
@@ -110,7 +111,7 @@ class Converter:
         lang : int, optional
             Default: "sgh". The language of the text
             Options: "sgh" (Shughni), "rush" (Rushani & Khufi),
-            "bart" (Bartangi & Roshorvi)
+            "bart" (Bartangi & Roshorvi), "wakh" (Wakhi)
         base: str, optional
             Default: None. The base orthography, one of the two options:
             "lat" (Latin), "cyr" (Cyrillic). If None, no base orthography is chosen
@@ -143,7 +144,13 @@ class Converter:
                 else:
                     self._ortho[row[0]] = {
                         headers[i]: row[i] for i in range(1, len(row))}
-        
+
+        if lang in ("sgh", "rush", "bart"):
+            ortho_file_path = ortho_file_path_sgh
+        elif lang in ("wakh",):
+            ortho_file_path = ortho_file_path_wakh
+        else:
+            raise ValueError(f"Language {lang} is not known to the converter!")
         with open(ortho_file_path, 'r', encoding='utf-8-sig') as f:  # encoding 'utf-8-sig' helps to get rid
             self._final_ortho = [x.strip("\n") for x in f.readlines()]  # of some technical .csv symbols
         
