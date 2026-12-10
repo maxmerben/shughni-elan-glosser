@@ -99,7 +99,12 @@
 ,,"ӡul","small.M","N",,
 ,,"a","? VOC","? PRT",,
 ,,"ā","? D3.F.SG","DEM",,
+,,"abêx̌t","swallow.INF","V",,"inf"
+,,"abêz","swallow","V",,"npst.3sg"
 ,,"abor","once","PRT",,
+,,"abox̌č","swallow.PF","V",,"pf"
+,,"abox̌t","swallow.PST","V",,"pst"
+,,"aboz","swallow","V",,"npst"
 ,,"ač","hardly","PRT",,
 ,,"ačaθ","at_all","PRT",,
 ,,"ačen","ADR","PRT",,
@@ -110,21 +115,34 @@
 ,,"am","? D3.LOC / D1.SG (k-am) / COORD5 / calm","? DEM.LOC / DEM / CONJ / N",,
 ,,"ām","? COORD5","? CONJ",,
 ,,"amdigar","RECP","PRO",,
-,"verb","andī","get_up","V",,
-,"verb","andiz","get_up","V",,
-,"verb","andīz","get_up","V",,
-,"verb","andiʒ","get_up","V",,
-,"verb","andīʒ","get_up","V",,
-,"verb","andoy","get_up.F/PL","V",,
-,"verb","andūy","get_up.M.SG","V",,
+,,"anc","sew","V",,"npst.2pl.sh"
+,,"anca","sew","V",,"imper"
+,,"ancā","sew","V",,"npst.1sg.sh"
+,,"ancāv","sew","V",,"npst"
+,,"ancīv","sew","V",,"npst.3sg"
+,,"ancīvd","sew.INF","V",,"inf"
+,,"ancūvd","sew.PST","V",,"pst"
+,,"ancūvǰ","sew.PF","V",,"pf"
+,,"andīc","get_up.PF.F","V",,"pf.f"
+,,"andīd","get_up.INF","V",,"inf"
+,,"andiz","get_up","V",,"npst"
+,,"andīz","get_up","V",,"npst.3sg"
+,,"andiʒ","get_up","V",,"npst"
+,,"andīʒ","get_up","V",,"npst.3sg"
+,,"andoyd","get_up.PST.F","V",,"pst.f"
+,,"andoyǰ","get_up.PF.PL","V",,"pf.pl"
+,,"andūyd","get_up.PST.M","V",,"pst.m"
+,,"andūyǰ","get_up.PF.M","V",,"pf.m"
 ,,"anê","isnt_it","PRT",,
 ,,"ani","isnt_it","PRT",,
-,"verb","anǰ","? keep","? V",,
-,"verb","anǰa","? PTCL / keep","? PRT / V",,
-,"verb","anǰā","keep","V",,
-,"verb","anǰāv","keep","V",,
-,"verb","anǰīv","keep","V",,
-,"verb","anǰūv","keep","V",,
+,,"anǰ","keep","V",,"npst.2pl.sh"
+,"verb","anǰa","? PTCL / keep","? PRT / V",,"imper"
+,,"anǰā","keep","V",,"npst.1sg.sh"
+,,"anǰāv","keep","V",,"npst"
+,,"anǰīv","keep","V",,"npst.3sg"
+,,"anǰīvd","keep.INF","V",,"inf"
+,,"anǰūvd","keep.PST","V",,"pst"
+,,"anǰūvǰ","keep.PF","V",,"pf"
 ,,"aqůni","real","N",,
 ,,"ar","? DOWN / every","? PREP / PRO",,"перемещение к ориентиру ниже говорящего (‘в дом / в доме [который ниже]’)"
 ,"prefix","ar-","DOWN","PREP",,
@@ -146,62 +164,102 @@
 ,,"bač","child","N",,
 ,,"bačā","child","N",,
 ,,"bād","then","N",,
+,,"bāf","be_possible","V",,"npst"
 ,,"baɣer","maybe","PRT",,
+,,"balad","familiar","N",,
 ,,"baland","tall","N",,
 ,,"banokāf","suddenly","N",,
 ,,"bašānd","good","N",,
 ,,"bax̌xix̌","forgiveness","N",,
-,"verb","be","? disappear","? V",,
 ,"prefix","be-","? CARIT","PREP",,
-,"verb","bes","? disappear","? V",,
-,"verb","bêx̌","play","V",,
-,"verb","beδ","? disappear","? V",,
+,,"bed","? disappear.PST / disappear.INF","V",,"pst / inf"
+,,"bes","disappear","V",,"npst"
+,,"bêx̌č","play.PF","V",,"pf"
+,,"bêx̌t","? play.PST / play.INF / send.INF","V",,"pst / inf / inf"
+,,"bêz","? play / send","V",,"npst.3sg / npst.3sg"
+,,"beδǰ","disappear.PF","V",,"pf"
 ,,"bic","child.F","N",,
 ,,"bidāl","swapping","N",,
 ,,"bīdi","better","N",,
+,,"bīfč","be_possible.PF","V",,"pf"
+,,"bīft","? be_possible.PST / be_possible.INF","V",,"pst / inf"
 ,,"biland","tall","N",,
+,,"binês","lose","V",,"npst"
+,,"binêsč","lose.PF","V",,"pf"
+,,"binêst","? lose.PST / lose.INF","V",,"pst / inf"
 ,,"bīr","? SUB / bottom","? POST / N",,"нижний, под(о), из-под"
+,,"birêx̌t","drink.INF","V",,"inf"
+,,"birêz","drink","V",,"npst"
 ,,"bīrīn","? SUB / bottom","? POST / N",,"нижний, под(о), из-под"
+,,"birox̌č","drink.PF","V",,"pf"
+,,"birox̌t","drink.PST","V",,"pst"
 ,,"bisyor","much","N",,
 ,,"biyor","yesterday","N",,
-,"verb","bof","be_possible","V",,
+,,"bof","be_possible","V",,"npst.3sg"
 ,,"boɣ","garden","N",,
 ,,"bovar","trust","N",,
 ,,"bowar","trust","N",,
 ,,"bowari","trust","N",,
+,,"box̌č","send.PF","V",,"pf"
+,,"box̌t","send.PST","V",,"pst"
 ,,"boyad","must","PRT",,
+,,"boz","? play / send","V",,"npst / npst.3sg / npst / npst.3sg"
 ,,"buc","child.M","N",,
 ,,"buzurgwor","greatest","N",,
 ,,"ca","SUBD1","CONJ",,
+,,"čān","dig","V",,"npst"
 ,,"čāp","left","N",,
 ,,"carāng","how","PRO",,
 ,,"card","why","PRO",,
 ,,"cavor","four","NUM",,
 ,,"čāy","who","PRO",,
 ,,"cem","eye","N",,
-,"verb","cêp","touch","V",,
+,,"čemb","agree","V",,"npst"
+,,"čembč","agree.PF","V",,"pf"
+,,"čembt","? agree.PST / agree.INF","V",,"pst / inf"
+,,"čemč","agree.PF","V",,"pf"
+,,"čemt","? agree.PST / agree.INF","V",,"pst / inf"
+,,"cêp","touch","V",,"npst"
+,,"cêpč","touch.PF","V",,"pf"
+,,"cêpt","? touch.PST / touch.INF","V",,"pst / inf"
+,,"cêx̌","gather","V",,"npst"
+,,"cêx̌č","gather.PF","V",,"pf"
+,,"cêx̌t","? gather.PST / gather.INF","V",,"pst / inf"
 ,,"či","? PROSP / who.O / CONT1","? V.AFF / PRO / PREP",,"опора на части тела (‘на спине’)"
-,"verb","čī","? who.O / thing / do","? PRO / V",,
+,"verb","čī","? who.O / thing","? PRO",,
 ,"prefix","či-","? PROSP / CONT1","? V.AFF / PREP",,"опора на части тела (‘на спине’)"
-,,"čīd","house","N",,
+,,"čīd","? house / do.INF","? N / V",,"inf"
 ,,"čidům","which","PRO",,
+,,"cif","steal","V",,"npst"
+,,"cifč","steal.PF","V",,"pf"
+,,"cift","? steal.PST / steal.INF","V",,"pst / inf"
+,,"čīɣ̌ʒ","do.PF.F","V",,"pf.f"
+,,"čīnč","dig.PF","V",,"pf"
+,,"čīnt","? dig.PST / dig.INF","V",,"pst / inf"
 ,,"čīr","what","PRO",,
-,"verb","čis","? look","? V",,
-,"verb","čīx̌","? look","? V",,
+,,"čis","look","V",,"npst / npst.3sg"
+,,"čīx̌t","look.INF","V",,"inf"
 ,,"čīz","thing","? PRO / N",,
 ,,"čīzard","why","PRO",,
 ,,"čor","? four / husband","? NUM / N",,
 ,,"čorik","man","N",,
-,"verb","čos","look","V",,
-,"verb","ču","? do.PST","? V",,
-,"verb","čū","do","V",,
-,"verb","čūɣ̌","do","V",,
+,,"čos","look","V",,"npst.3sg"
+,,"ču","do.PST","V",,"pst.sh"
+,,"čūd","do.PST","V",,"pst"
+,,"čūɣ̌ǰ","do.PF","V",,"pf"
+,,"čuk","hit","V",,"npst"
+,,"čukč","hit.PF","V",,"pf"
+,,"čukt","? hit.PST / hit.INF","V",,"pst / inf"
+,,"čůn","dig","V",,"npst.3sg"
 ,,"cůnd","how_much","PRO",,
-,"verb","čūx̌","look","V",,
+,,"čūx̌č","look.PF","V",,"pf"
+,,"čūx̌t","look.PST","V",,"pst"
 ,"verb","dā","? give","? PV",,
 ,"verb","dāk","give","PV",,
 ,,"dam","? D2.F.SG.O / moment","? DEM / N",,
-,,"dām","? back / breath / blow_fire","? N / V",,
+,,"dām","? back / breath / blow_fire","? N / V",,"npst"
+,,"dāmč","blow_fire.PF","V",,"pf"
+,,"dāmt","? blow_fire.PST / blow_fire.INF","V",,"pst / inf"
 ,,"dar","INC","PRT",,
 ,,"daraw","? INC / immediately","? PRT / N",,
 ,,"daraxt","tree","N",,
@@ -214,12 +272,18 @@
 ,,"dawrā","time","N",,
 ,,"daδ","? D2.PL / then","? DEM / PRT",,
 ,,"dāδ","? D2.PL / then","? DEM / PRT",,
-,"verb","de","? enter","? V",,
+,,"dê","hit","V",,"npst / npst.3sg"
+,,"dêč","hit.PF","V",,"pf"
+,,"ded","? enter.PST / enter.INF","V",,"pst / inf"
 ,,"def","D2.PL.O","DEM",,
 ,,"der","late","N",,
+,,"dêt","hit.PST","V",,"pst"
 ,,"dev","D2.PL.O","DEM",,
-,"verb","deδ","enter","V",,
-,,"di","? D2.M.SG.O / SUBD2 / hit","? DEM / CONJ / V",,
+,,"deδ","enter","V",,"npst"
+,,"deδǰ","enter.PF","V",,"pf"
+,,"di","? D2.M.SG.O / SUBD2 / hit","? DEM / CONJ / V",,"npst"
+,,"dī","hit","V",,"npst.3sg / npst.1sg.sh"
+,,"dīč","hit.PF","V",,"pf"
 ,,"didê","COMPL","CONJ",,
 ,,"didi","COMPL","CONJ",,
 ,,"diga","other","PRO",,
@@ -227,8 +291,13 @@
 ,,"diraxt","tree","N",,
 ,,"dis","such","PRO",,
 ,,"disga","such","PRO",,
-,,"dives","show","V",,
-,,"divix̌","show","V",,
+,,"dīt","? hit.PST / hit.INF","V",,"pst / inf"
+,,"dives","show","V",,"npst"
+,,"divix̌č","show.PF","V",,"pf"
+,,"divix̌t","? show.PST / show.INF","V",,"pst / inf"
+,,"diwen","drive_away","V",,"npst"
+,,"diwenč","drive_away.PF","V",,"pf"
+,,"diwent","? drive_away.PST / drive_away.INF","V",,"pst / inf"
 ,,"dod","father","N",,
 ,,"du","? two","? NUM",,
 ,,"důnā","unit","N",,
@@ -236,25 +305,40 @@
 ,,"dūs","a_little","PRT",,
 ,,"e","? VOC / D2.LOC","? PRT / DEM.LOC",,
 ,,"ed","D2.LOC","DEM.LOC",,
-,"verb","fām","understand","V",,
+,,"fām","understand","V",,"npst"
+,,"fāmč","understand.PF","V",,"pf"
+,,"fāmt","? understand.PST / understand.INF","V",,"pst / inf"
+,,"fāmůn","explain","V",,"npst"
+,,"fāmůnč","explain.PF","V",,"pf"
+,,"fāmůnt","? explain.PST / explain.INF","V",,"pst / inf"
 ,,"fanā","much","N",,
 ,,"fānd","lie","N",,
 ,,"farq","difference","N",,
 ,,"farz","example","N",,
 ,,"fikri","thought","N",,
-,"verb","firāp","reach","V",,
-,"verb","firêp","deliver","V",,
-,"verb","firīp","reach","V",,
-,"verb","firop","reach","V",,
-,,"for","want","V",,
+,,"firāp","reach","V",,"npst"
+,,"firêp","deliver","V",,"npst"
+,,"firêpč","deliver.PF","V",,"pf"
+,,"firêpt","? deliver.PST / deliver.INF","V",,"pst / inf"
+,,"firīpč","reach.PF","V",,"pf"
+,,"firīpt","? reach.PST / reach.INF","V",,"pst / inf"
+,,"firop","reach","V",,"npst.3sg"
+,,"for","want","V",,"npst"
+,,"forč","want.PF","V",,"pf"
+,,"fort","? want.PST / want.INF","V",,"pst / inf"
 ,,"fuk","all","PRO",,
 ,,"fukaθ","all","PRO",,
 ,,"gandā","bad","N",,
 ,,"gāp","word","N",,
-,,"gārδ","turn","V",,
-,,"garδen","rotate","V",,
-,"verb","gāx̌","turn","V",,
+,,"garginūx̌ā","surroundings","N",,
+,,"gargūx̌ā","surroundings","N",,
+,,"gārδ","turn","V",,"npst"
+,,"garδen","overturn","V",,"npst"
+,,"garδenč","overturn.PF","V",,"pf"
+,,"garδent","? overturn.PST / overturn.INF","V",,"pst / inf"
+,,"gāx̌č","turn.PF","V",,"pf"
 ,,"gax̌t","coming_back","N",,
+,,"gāx̌t","? turn.PST / turn.INF","V",,"pst / inf"
 ,,"gīr","fixed","N",,
 ,,"guno","sin","N",,
 ,,"gůr","grave","N",,
@@ -283,10 +367,15 @@
 ,,"insof","justice","N",,
 ,,"ǰa","? P.LOC / CAUSE","POST",,"посессивный локатив (‘у меня, при мне’)"
 ,,"ǰād","P.LOC","POST",,"посессивный локатив (‘у меня, при мне’)"
+,,"ǰakč","bark.PF","V",,"pf"
+,,"ǰākt","bark.INF","V",,"inf"
 ,,"ǰald","fast","N",,
 ,,"ǰāld","fast","N",,
 ,,"ǰām","gathered","N",,
 ,,"ǰangāl","forest","N",,
+,,"ǰaq","bark","V",,"npst"
+,,"ǰaqč","bark.PF","V",,"pf"
+,,"ǰaqt","? bark.PST / bark.INF","V",,"pst / inf"
 ,,"ǰāt","CAUSE","POST",,"причина, цель, бенефактив (‘ради науки’)"
 ,,"ǰi","P.LOC","POST",,"посессивный локатив (‘у меня, при мне’)"
 ,,"ǰid","P.LOC","POST",,"посессивный локатив (‘у меня, при мне’)"
@@ -294,118 +383,198 @@
 ,,"ǰinow","like","POST",,
 ,,"ǰiwob","answer","N",,
 ,,"ǰoy","place","N",,
+,,"ǰuk","hit","V",,"npst"
+,,"ǰukč","hit.PF","V",,"pf"
+,,"ǰukt","? hit.PST / hit.INF","V",,"pst / inf"
+,,"ǰumb","tremble","V",,"npst"
+,,"ǰumbč","tremble.PF","V",,"pf"
+,,"ǰumbt","? tremble.PST / tremble.INF","V",,"pst / inf"
+,,"ǰumč","tremble.PF","V",,"pf"
+,,"ǰumt","? tremble.PST / tremble.INF","V",,"pst / inf"
 ,,"ǰůn","? soul","? N",,
+,,"k","do","V",,"proh"
 ,"prefix","k-","EMPH","PRT",,
 ,,"ka","? where","? PRO",,
 ,,"kā","where","PRO",,
 ,,"kād","where","PRO",,
+,,"kaɣ̌","cut","V",,"npst"
 ,,"kāl","head","N",,
 ,,"kam","a_little","N",,
 ,,"kām","a_little","N",,
+,,"kan","do","V",,"npst"
 ,,"kandi","where","PRO",,
 ,,"kata","much","? N",,
 ,,"kāy","where","PRO",,
 ,,"kayůn","pear","N",,
-,,"ki","do","V",,
+,,"kêx","cough","V",,"npst"
+,,"kêxč","cough.PF","V",,"pf"
+,,"kêxt","? cough.PST / cough.INF","V",,"pst / inf"
+,,"ki","do","V",,"imper"
 ,,"kid","dog.F","N",,
-,"verb","kin","do","V",,
+,,"kīɣ̌","cut","V",,"npst.3sg"
+,,"kin","do","V",,"npst"
 ,,"kīnā","old","N",,
 ,,"kitob","book","N",,
-,"verb","kix̌","do","V",,
+,,"kix̌","do","V",,"npst.3sg"
+,,"kix̌t","cut.INF","V",,"inf"
 ,,"kor","work","N",,
 ,,"ku","PTCL","PRT",,
 ,,"kū","mountain","N",,
 ,,"kud","? dog / dog.M","N",,
+,,"kūdak","baby","N",,
 ,,"kůnā","old","N",,
+,,"kux̌č","cut.PF","V",,"pf"
+,,"kux̌t","cut.PST","V",,"pst"
 ,"verb","lā","? let","? PV",,
 ,"verb","lāk","let","? PV / CONJ",,
 ,,"lap","much","PRT",,
 ,,"lāv","some","PRO",,
+,,"lo","say","V",,"npst"
 ,,"loy","some","PRO",,
 ,,"lozum","necessary","N",,
-,"verb","lu","? say","? V",,
-,"verb","lů","say","V",,
-,"verb","lův","say","V",,
+,,"lu","? say / say.PST","V",,"npst / pst.sh"
+,,"lů","say","V",,"npst / npst.1sg.sh"
+,,"luv","say","V",,"npst / npst.3sg"
+,,"lův","say","V",,"npst / npst.3sg"
+,,"luvd","? say.PST / say.INF","V",,"pst / inf"
+,,"lůvd","? say.PST / say.INF","V",,"pst / inf"
+,,"luvǰ","say.PF","V",,"pf"
+,,"lůvǰ","say.PF","V",,"pf"
 ,"prefix","ma-","? CONT2 / NEG.IRR","? PREP / V.AFF",,"в основном, сочетается с названиями частей тела (mi-ɣêv ‘во рту’)"
 ,"prefix","mā-","NEG.IRR","V.AFF",,"отрицание императива"
 ,,"mābad","temple","N",,
 ,,"maǰbūr","force","N",,
 ,,"mālum","known","N",,
 ,,"mam","D1.F.SG.O","DEM",,
-,,"mar","? die","? V",,
+,,"mar","die","V",,"npst"
 ,,"mardum","people","N",,
 ,,"markāb","donkey","N",,
 ,,"māš","PRN.1PL","PERS",,
+,,"māw","meow","V",,"npst"
+,,"māwč","meow.PF","V",,"pf"
+,,"māwd","meow.INF","V",,"inf"
+,,"māwǰ","meow.PF","V",,"pf"
+,,"māwt","? meow.PST / meow.INF","V",,"pst / inf"
 ,,"māδ","D1.PL","DEM",,
 ,,"maδor","noon","N",,
 ,,"mef","D1.PL.O","DEM",,
-,"verb","men","be_left","V",,
+,,"men","be_left","V",,"npst"
+,,"menč","be_left.PF","V",,"pf"
+,,"ment","? be_left.PST / be_left.INF","V",,"pst / inf"
 ,,"mev","D1.PL.O","DEM",,
 ,,"meθ","day","N",,
 ,,"mi","? D1.M.SG.O / CONT2","? DEM / PREP",,"в основном, сочетается с названиями частей тела (mi-ɣêv ‘во рту’)"
-,,"mī","? die","? V",,
-,,"mīɣ̌","? die","? V",,
+,,"mīd","die.INF","V",,"inf"
+,,"mīɣ̌ʒ","die.PF.F","V",,"pf.f"
 ,,"minūt","minute","N",,
-,,"mir","? die","? V",,
-,,"mīr","? die / nobleman","? V / N",,
+,,"mīr","? die / nobleman","? V / N",,"npst.3sg"
 ,,"mis","ADD2","PRT",,
 ,,"misol","example","? N / PRT",,
-,,"mo","? die.F/PL / PRN.1SG.O","? V / PRO",,
-,,"moɣ̌","? die","? V",,
+,,"mizd","? build.PST / build.INF","V",,"pst / inf"
+,,"mīzd","? build.PST / build.INF","V",,"pst / inf"
+,,"mizǰ","build.PF","V",,"pf"
+,,"mīzǰ","build.PF","V",,"pf"
+,,"mo","? PRN.1SG.O","? PRO",,
+,,"mod","die.PST.F","V",,"pst.f"
+,,"moɣ̌ǰ","die.PF.PL","V",,"pf.pl"
+,,"mol","smear","V",,"npst"
+,,"molč","smear.PF","V",,"pf"
+,,"molt","? smear.PST / smear.INF","V",,"pst / inf"
 ,,"mošīn","car","N",,
+,,"moz","build","V",,"npst"
 ,,"mu","PRN.1SG.O","PERS",,
-,,"mū","? die.M.SG","? V",,
-,,"mūɣ̌","? die","? V",,
+,,"mūd","die.PST.M","V",,"pst.m"
+,,"mūɣ̌ǰ","die.PF.M","V",,"pf.m"
 ,,"mumkin","maybe","PRT",,
 ,,"mūn","apple","N",,
 ,,"na","NEG","? V.AFF / CONJ / PRT",,
 ,"prefix","nā","QUOT / NEG.Q","PRT",,
 ,"prefix","na-","NEG","V.AFF",,"общий показатель отрицания"
-,"verb","naɣ̌ǰā","? pass.F/PL","V",,
-,"verb","naɣ̌ǰī","? pass / pass.M.SG","V",,
-,"verb","naɣ̌ǰīs","pass","V",,
-,"verb","naɣ̌ǰīδ","pass","V",,
+,,"naɣ̌ǰād","pass.PST.F","V",,"pst.f"
+,,"naɣ̌ǰāδǰ","pass.PF.PL","V",,"pf.pl"
+,,"naɣ̌ǰīc","pass.PF.F","V",,"pf.f"
+,,"naɣ̌ǰīd","? pass.PST.M / pass.INF","V",,"pst.m / inf"
+,,"naɣ̌ǰīs","pass","V",,"npst"
+,,"naɣ̌ǰīδǰ","pass.PF.M","V",,"pf.m"
+,,"naɣ̌ʒimb","spend","V",,"npst"
+,,"naɣ̌ʒimbt","spend.PST","V",,"pst"
+,,"naɣ̌ʒimč","spend.PF","V",,"pf"
+,,"naɣ̌ʒimt","? spend.PST / spend.INF","V",,"pst / inf"
+,,"naɣ̌ʒinb","spend","V",,"npst"
 ,,"naǰot","salvation","N",,
 ,,"nāla","QUOT","PRT",,
 ,,"nān","mother","N",,
 ,,"naqli","story","N",,
 ,,"naw","? new / again / just","? N / PRT",,
-,"verb","nāw","cry","V",,
+,,"nāw","cry","V",,"npst"
 ,,"naxčīr","mountain_goat","N",,
-,"verb","nax̌t","go_out","V",,
-,"verb","nax̌ti","go_out","V",,
-,"verb","nax̌tī","go_out","V",,
-,"verb","nax̌tīz","go_out","V",,
-,"verb","nax̌toy","go_out.F/PL","V",,
-,"verb","nax̌tūy","go_out.M.SG","V",,
+,,"nax̌ti","go_out","V",,"npst"
+,,"nax̌tī","go_out","V",,"npst.1sg.sh"
+,,"nax̌tīc","go_out.PF.F","V",,"pf.f"
+,,"nax̌tīd","go_out.INF","V",,"inf"
+,,"nax̌tīz","go_out","V",,"npst.3sg"
+,,"nax̌toyd","go_out.PST.F","V",,"pst.f"
+,,"nax̌toyǰ","go_out.PF.PL","V",,"pf.pl"
+,,"nax̌tūyd","go_out.PST.M","V",,"pst.m"
+,,"naxtūyǰ","go_out.PF.M","V",,"pf.m"
 ,,"nay","no","PRT",,
 ,,"nāy","no","PRT",,
 ,,"nazdīk","close","N",,
-,,"nêδ","seat","V",,
-,,"niɣix̌","listen","V",,
-,,"niɣůɣ̌","listen","V",,
-,,"niɣux̌","listen","V",,
+,,"nêɣ̌","roam","V",,"npst"
+,,"nêɣ̌d","? roam.PST / roam.INF / wander.PST / wander.INF","V",,"pst / inf / pst / inf"
+,,"nêɣ̌ǰ","? roam.PF / wander.PF","V",,"pf / pf"
+,,"nêst","seat.INF","V",,"inf"
+,,"nêδ","seat","V",,"npst"
+,,"nêδd","? seat.PST / seat.INF","V",,"pst / inf"
+,,"nêδǰ","seat.PF","V",,"pf"
+,,"niɣix̌t","listen.INF","V",,"inf"
+,,"niɣůɣ̌","listen","V",,"npst"
+,,"niɣux̌č","listen.PF","V",,"pf"
+,,"niɣux̌t","listen.PST","V",,"pst"
 ,,"nīli","blue","N",,
-,"verb","nimêy","seem","V",,
-,"verb","nimoy","seem","V",,
-,"verb","nīs","sit","V",,
-,,"nist","be.NEG","V",,
-,"verb","niviš","write","V",,
-,"verb","nīw","cry","V",,
-,"verb","niθ","sit","V",,
-,"verb","nīθ","sit","V",,
+,,"nimêyč","seem.PF","V",,"pf"
+,,"nimêyd","? seem.PST / seem.INF","V",,"pst / inf"
+,,"nimêyǰ","seem.PF","V",,"pf"
+,,"nimêyt","? seem.PST / seem.INF","V",,"pst / inf"
+,,"nimoy","seem","V",,"npst / npst.3sg / npst.3sg"
+,,"nīsc","sit.PF.F","V",,"pf.f"
+,,"nīst","sit.INF","V",,"inf"
+,,"niviš","write","V",,"npst"
+,,"nivišč","write.PF","V",,"pf"
+,,"nivišt","? write.PST / write.INF","V",,"pst / inf"
+,,"nīwd","? cry.PST / cry.INF","V",,"pst / inf"
+,,"niwêzd","? play_instrument.PST / play_instrument.INF","V",,"pst / inf"
+,,"niwêzǰ","play_instrument.PF","V",,"pf"
+,,"nīwǰ","cry.PF","V",,"pf"
+,,"niwoz","play_instrument","V",,"npst"
+,,"nix̌p","step_on","V",,"npst.2pl.sh"
+,,"nix̌pa","step_on","V",,"npst"
+,,"nix̌pā","step_on","V",,"npst.1sg.sh"
+,,"nix̌pār","step_on","V",,"npst"
+,,"nix̌pīd","step_on.INF","V",,"inf"
+,,"nix̌pīr","step_on","V",,"npst.3sg"
+,,"nix̌pūd","step_on.PST","V",,"pst"
+,,"nix̌pūɣ̌ǰ","step_on.PF","V",,"pf"
+,,"niθ","sit","V",,"npst"
+,,"nīθ","sit","V",,"npst.3sg"
 ,"prefix","no-","NEG","N.AFF",,"именное отрицание (Саша Сергиенко)"
 ,,"nog","hope","PRT",,
 ,,"nogin","hope","PRT",,
+,,"noɣ̌","wander","V",,"npst"
 ,,"nok","pear","N",,
-,"verb","nos","sit.F/PL","V",,
+,,"nol","groan","V",,"npst"
+,,"nolč","groan.PF","V",,"pf"
+,,"nolt","? groan.PST / groan.INF","V",,"pst / inf"
+,,"nosč","? sit.PF.PL / seat.PF","V",,"pf.pl / pf"
+,,"nošč","sit.PF.PL","V",,"pf.pl"
+,,"nost","? sit.PST.F / seat.PST","V",,"pst.f / pst"
 ,,"noto","lets_say","PRT",,
 ,,"now","nine","NUM",,
-,"verb","nů","cry","V",,
+,,"nů","cry","V",,"npst.3sg"
 ,,"nům","name","N",,
 ,,"nur","today","N",,
-,"verb","nūs","sit.M.SG","V",,
-,"verb","nūš","? sit.M.SG","V",,
+,,"nūsč","sit.PF.M","V",,"pf.m"
+,,"nūst","sit.PST.M","V",,"pst.m"
 ,,"o","? OR","? CONJ",,
 ,,"odam","person","N",,
 ,,"osmůn","sky","N",,
@@ -414,19 +583,82 @@
 ,,"ox̌no","friend","N",,
 ,"prefix","pad-","UP","PREP",,
 ,,"pāli","side","N",,
+,,"paloys","work","V",,"npst"
+,,"paloysč","work.PF","V",,"pf"
+,,"paloyst","? work.PST / work.INF","V",,"pst / inf"
 ,,"panǰ","five","NUM",,
 ,,"par","INS","PREP",,"инструменталис"
 ,"prefix","par-","REFC","V.AFF",,
+,,"parǰi","take_over","V",,"imper"
+,,"parǰī","take_over","V",,"npst.1sg.sh"
+,,"parǰīv","take_over","V",,"npst"
+,,"parǰīvd","take_over.INF","V",,"inf"
+,,"parǰūvd","take_over.PST","V",,"pst"
+,,"parǰūvǰ","take_over.PF","V",,"pf"
 ,,"pārk","leaf","N",,
+,,"parδ","sell","V",,"npst.2pl.sh"
+,,"parδa","sell","V",,"npst"
+,,"parδā","sell","V",,"npst.1sg.sh"
+,,"parδāδ","sell","V",,"npst"
+,,"parδêd","sell.INF","V",,"inf"
+,,"parδī","sell","V",,"npst.3sg"
+,,"parδod","sell.PST","V",,"pst"
+,,"parδoδǰ","sell.PF","V",,"pf"
 ,,"pas","therefore","PRT",,
-,"verb","pex̌c","ask","V",,
-,"verb","pex̌s","ask","V",,
+,,"pat","throw","V",,"npst.2pl.sh"
+,,"patê","throw","V",,"npst.1sg.sh"
+,,"patêw","throw","V",,"npst / npst.3sg / npst.3sg"
+,,"patêwč","throw.PF","V",,"pf"
+,,"patêwd","? throw.PST / throw.INF","V",,"pst / inf"
+,,"pati","throw","V",,"npst / imper"
+,,"patti","throw","V",,"npst"
+,,"pex̌c","ask","V",,"npst"
+,,"pêxč","cook.PF","V",,"pf"
+,,"pex̌cč","ask.PF","V",,"pf"
+,,"pex̌ct","? ask.PST / ask.INF","V",,"pst / inf"
+,,"pêxt","? cook.PST / cook.INF","V",,"pst / inf"
 ,,"pi","UP","PREP",,"перемещение к ориентиру выше говорящего (‘в дом / в доме [который выше]’)"
 ,,"pīnӡ","five","NUM",,
+,,"pinīwd","put_on.INF","V",,"inf"
+,,"pinīz","put_on","V",,"npst.3sg"
+,,"piniʒ","put_on","V",,"npst"
+,,"pinīʒ","put_on","V",,"npst.3sg"
+,,"pinūyd","put_on.PST","V",,"pst"
+,,"pinūyǰ","put_on.PF","V",,"pf"
 ,,"piro","before","? POST / N",,
+,,"pirš","sneeze","V",,"npst"
+,,"piršč","sneeze.PF","V",,"pf"
+,,"piršt","? sneeze.PST / sneeze.INF","V",,"pst / inf"
 ,,"pis","GOAL","PREP",,"цель (‘сходи за дровами’)"
 ,,"piš","cat","N",,
-,"verb","pitêw","throw","V",,
+,,"pišad","be_entertained.PST.F","V",,"pst.f"
+,,"pišāw","be_entertained","V",,"npst"
+,,"pišaδǰ","be_entertained.PF.PL","V",,"pf.pl"
+,,"pišêw","entertain","V",,"npst"
+,,"pišêwč","entertain.PF","V",,"pf"
+,,"pišêwd","? entertain.PST / entertain.INF","V",,"pst / inf"
+,,"pišêwt","? entertain.PST / entertain.INF","V",,"pst / inf"
+,,"pišic","be_entertained.PF.F","V",,"pf.f"
+,,"pišid","? be_entertained.INF / entertain.INF","V",,"inf / inf"
+,,"pišů","be_entertained","V",,"npst.3sg"
+,,"pišud","? be_entertained.PST.M / entertain.PST","V",,"pst.m / pst"
+,,"pišuδǰ","? be_entertained.PF.M / entertain.PF","V",,"pf.m / pf"
+,,"pišūδǰ","be_entertained.PF.M","V",,"pf.m"
+,,"pit","throw","V",,"npst.2pl.sh"
+,,"pitê","throw","V",,"npst.1sg.sh"
+,,"pitêw","throw","V",,"npst / npst.3sg / npst.3sg"
+,,"pitêwč","throw.PF","V",,"pf"
+,,"pitêwd","? throw.PST / throw.INF","V",,"pst / inf"
+,,"pitêwǰ","throw.PF","V",,"pf"
+,,"pittêw","throw","V",,"npst"
+,,"pix̌êw","shear","V",,"npst / npst.3sg / npst.3sg"
+,,"pix̌êwd","? shear.PST / shear.INF","V",,"pst / inf"
+,,"pix̌êwǰ","shear.PF","V",,"pf"
+,,"pix̌êwt","? shear.PST / shear.INF","V",,"pst / inf"
+,,"pix̌id","shear.INF","V",,"inf"
+,,"pix̌ud","shear.PST","V",,"pst"
+,,"pix̌uδǰ","shear.PF","V",,"pf"
+,,"pīʒ","cook","V",,"npst"
 ,,"pīδ","? footstep / time","? N",,
 ,,"potx̌o","king","N",,
 ,,"poδ","foot","N",,
@@ -437,86 +669,145 @@
 ,,"půst","skin","N",,
 ,,"půt","ball","N",,
 ,,"pūx̌ok","clothes","N",,
+,,"qalāp","search","V",,"npst"
+,,"qalāpč","search.PF","V",,"pf"
+,,"qalāpt","? search.PST / search.INF","V",,"pst / inf"
+,,"qar","caw","V",,"npst"
 ,,"qār","anger","N",,
+,,"qarč","caw.PF","V",,"pf"
 ,,"qaror","calm","N",,
+,,"qart","? caw.PST / caw.INF","V",,"pst / inf"
 ,,"qateθ","COM","POST",,"комитатив (‘с собакой’), инструменталис"
 ,,"qati","COM","POST",,"комитатив (‘с собакой’), инструменталис"
 ,,"qatīr","COM","POST",,"комитатив (‘с собакой’), инструменталис"
+,,"qilāpč","search.PF","V",,"pf"
+,,"qilāpt","search.INF","V",,"inf"
+,,"qilpā","search","V",,"npst"
+,,"qilpāt","search.PST","V",,"pst"
 ,,"qīn","hard","N",,
 ,,"qišloq","village","N",,
+,,"qīw","call","V",,"npst"
+,,"qīwč","call.PF","V",,"pf"
+,,"qīwd","? call.PST / call.INF","V",,"pst / inf"
+,,"qīwǰ","call.PF","V",,"pf"
+,,"qīwt","? call.PST / call.INF","V",,"pst / inf"
 ,,"qoq","dry","N",,
 ,,"qulluɣ","thanks","N",,
+,,"qurš","snore","V",,"npst"
+,,"qůrš","snore","V",,"npst"
+,,"quršč","snore.PF","V",,"pf"
+,,"qůršč","snore.PF","V",,"pf"
+,,"quršt","? snore.PST / snore.INF","V",,"pst / inf"
+,,"qůršt","? snore.PST / snore.INF","V",,"pst / inf"
 ,,"rāng","SIMIL","PRO",,
+,,"raqam","variety","N",,
 ,,"rawůn","going","N",,
-,"verb","re","stay","V",,
-,"verb","reδ","stay","V",,
-,"verb","ribê","put","V",,
-,"verb","ribi","put","V",,
-,"verb","ribī","put","V",,
-,"verb","ribīz","put","V",,
-,"verb","ribūy","put","V",,
-,,"ricīs","run_away","V",,
-,,"ricīθ","run_away","V",,
-,,"ricos","run_away.F/PL","V",,
-,,"ricūs","? run_away / run_away.M.SG","V",,
-,"verb","rimay","order","V",,
-,"verb","rimê","order","V",,
-,"verb","rimi","order","V",,
-,"verb","rimī","order","V",,
-,"verb","rimo","order","V",,
-,"verb","rimoδ","order","V",,
-,"verb","rinês","forget","V",,
-,"verb","rinīx̌","forget","V",,
-,"verb","rinūx̌","forget","V",,
-,"verb","ris","stay","V",,
-,,"riwax̌","fly.F/PL","V",,
-,,"riwāz","fly","V",,
-,,"riwix̌","fly","V",,
-,,"riwoz","fly","V",,
-,,"riwux̌","? fly / fly.M.SG","V",,
+,,"rayd","stay.PST","V",,"pst"
+,,"red","? stay.PST / stay.INF","V",,"pst / inf"
+,,"reδǰ","stay.PF","V",,"pf"
+,,"ribay","put","V",,"npst"
+,,"ribê","put","V",,"npst"
+,,"ribi","put","V",,"npst"
+,,"ribīd","put.INF","V",,"inf"
+,,"ribīz","put","V",,"npst.3sg"
+,,"ribūyd","put.PST","V",,"pst"
+,,"ribūyǰ","put.PF","V",,"pf"
+,,"ricīsc","run_away.PF.F","V",,"pf.f"
+,,"ricīst","run_away.INF","V",,"inf"
+,,"ricīθ","run_away","V",,"npst"
+,,"ricošč","run_away.PF.PL","V",,"pf.pl"
+,,"ricost","run_away.PST.F","V",,"pst.f"
+,,"ricūšč","run_away.PF.M","V",,"pf.m"
+,,"ricūst","run_away.PST.M","V",,"pst.m"
+,,"rimay","order","V",,"npst"
+,,"rimayu","order","V",,"npst.1sg.sh"
+,,"rime","order","V",,"npst.3sg"
+,,"rimêd","order.INF","V",,"inf"
+,,"rimi","order","V",,"npst"
+,,"rimī","order","V",,"npst.1sg.sh"
+,,"rimod","order.PST","V",,"pst"
+,,"rimoδǰ","order.PF","V",,"pf"
+,,"rinês","forget","V",,"npst"
+,,"rinīx̌t","forget.INF","V",,"inf"
+,,"rinūx̌č","forget.PF","V",,"pf"
+,,"rinūx̌t","forget.PST","V",,"pst"
+,,"ris","stay","V",,"npst"
+,,"riwax̌č","fly.PF.PL","V",,"pf.pl"
+,,"riwax̌t","fly.PST.F","V",,"pst.f"
+,,"riwāz","fly","V",,"npst"
+,,"riwêz","make_fly","V",,"npst"
+,,"riwêzd","? make_fly.PST / make_fly.INF","V",,"pst / inf"
+,,"riwêzǰ","make_fly.PF","V",,"pf"
+,,"riwix̌c","fly.PF.F","V",,"pf.f"
+,,"riwix̌t","fly.INF","V",,"inf"
+,,"riwoz","fly","V",,"npst.3sg"
+,,"riwux̌č","fly.PF.M","V",,"pf.m"
+,,"riwux̌t","fly.PST.M","V",,"pst.m"
 ,,"rizīn","daughter","N",,
 ,,"rost","right","N",,
 ,,"rozavi","pink","N",,
 ,,"rūšt","red","N",,
 ,,"rūz","day","N",,
-,"verb","s","? become / go","? V",,
-,"verb","sa","? become.F/PL / go.F/PL / become / go","V",,
+,,"s","? go / become","V",,"npst.2pl.sh"
+,,"sa","? go / become","V",,"imper"
+,,"sā","? go / become","V",,"npst.1sg.sh"
 ,,"sabad","basket","N",,
 ,,"sad","hundred","NUM",,
 ,,"safed","white","N",,
 ,,"saɣīrā","orphan","N",,
 ,,"salům","hello","N",,
 ,,"salůmat","healthy","N",,
+,,"šānd","laugh","V",,"npst"
+,,"šanden","make_laugh","V",,"npst"
+,,"šandenč","make_laugh.PF","V",,"pf"
+,,"šandent","? make_laugh.PST / make_laugh.INF","V",,"pst / inf"
 ,,"sar","? most / beginning","N",,
 ,,"sār","morning","N",,
 ,,"sāraki","morning","N",,
 ,,"sarboz","soldier","N",,
-,"verb","sāw","? become / go","V",,
+,,"sat","? go / become.PST.F","V",,"pst.f"
+,,"sāw","? go / become","V",,"npst"
 ,,"sawol","question","N",,
 ,,"sawor","astride","N",,
+,,"saδǰ","? go / become.PF.PL","V",,"pf.pl"
 ,,"se","three","NUM",,
-,"verb","sen","lift","V",,
-,"verb","si","? become / go","V",,
+,,"sen","raise","V",,"npst"
+,,"senč","raise.PF","V",,"pf"
+,,"sent","? raise.PST / raise.INF","V",,"pst / inf"
 ,,"ši","now","PRT",,
+,,"sic","? go / become.PF.F","V",,"pf.f"
 ,,"šič","now","PRT",,
-,"verb","sifā","climb_up.F/PL","V",,
-,"verb","sifān","climb_up","V",,
-,"verb","sifī","? climb_up / climb_up.M.SG / climb_up.F/PL","V",,
-,"verb","sifīn","climb_up","V",,
-,"verb","sifīδ","climb_up","V",,
+,,"sid","? go / become.INF","V",,"inf"
+,,"sidd","? go / become.INF","V",,"inf"
+,,"sifād","climb_up.PST.F","V",,"pst.f"
+,,"sifān","climb_up","V",,"npst"
+,,"sifāδǰ","climb_up.PF.PL","V",,"pf.pl"
+,,"sifen","raise","V",,"npst"
+,,"sifenč","raise.PF","V",,"pf"
+,,"sifent","? raise.PST / raise.INF","V",,"pst / inf"
+,,"sifīc","climb_up.PF.F","V",,"pf.f"
+,,"sifīd","? climb_up.PST.M / climb_up.INF","V",,"pst.m / inf"
+,,"sifīn","climb_up","V",,"npst.3sg"
+,,"sifīδǰ","climb_up.PF.M","V",,"pf.m"
 ,,"šīg","calf","N",,
-,"verb","šīn","laugh","V",,
-,"verb","sit","? become / go","V",,
+,,"šīnč","laugh.PF","V",,"pf"
+,,"šīnt","? laugh.PST / laugh.INF","V",,"pst / inf"
+,,"sit","? go / become.INF","V",,"inf"
+,,"sitt","? go / become.INF","V",,"inf"
 ,,"šo","? king","? N",,
 ,,"soat","hour","N",,
 ,,"sof","clear","N",,
 ,,"šoh","? king","? N",,
 ,,"sol","year","N",,
 ,,"soxt","sort","N",,
-,"verb","su","? become.M.SG / go.M.SG","V",,
-,"verb","sů","? become / go","V",,
+,,"soδǰ","? go / become.PF.PL","V",,"pf.pl"
+,,"sů","? go / become","V",,"npst.3sg"
 ,,"šukrat","gratitude","N",,
-,"verb","suδ","? become / go","V",,
+,,"šůn","laugh","V",,"npst.3sg"
+,,"sut","? go / become.PST.M","V",,"pst.m"
+,,"sutt","? go / become.PST.M","V",,"pst.m"
+,,"suδǰ","? go / become.PF.M","V",,"pf.m"
+,,"sūδǰ","? go / become.PF.M","V",,"pf.m"
 ,,"ta","FUT","PRT",,
 ,,"tā","? FUT","? PRT",,
 ,,"tām","? then","? PRT",,
@@ -531,24 +822,35 @@
 ,,"taš","PROSP","PRT",,
 ,,"tāt","father","N",,
 ,,"tayor","finished","N",,
-,"verb","tāž","pull","V",,
+,,"tāž","pull","V",,"npst"
 ,,"têr","black","N",,
 ,,"tez","fast","N",,
-,"verb","ti","? leave","? V",,
-,"verb","tī","leave","? V",,
-,"verb","tilāb","ask_for","V",,
-,"verb","tilāp","ask_for","V",,
+,,"ti","leave","V",,"npst / imper"
+,,"tī","leave","V",,"npst.1sg.sh"
+,,"tīc","leave.PF.F","V",,"pf.f"
+,,"tīd","leave.INF","V",,"inf"
+,,"tilāb","ask_for","V",,"npst"
+,,"tilābt","ask_for.PST","V",,"pst"
+,,"tilāp","ask_for","V",,"npst.3sg"
+,,"tilāpč","ask_for.PF","V",,"pf"
+,,"tilāpt","? ask_for.PST / ask_for.INF","V",,"pst / inf"
+,,"tilīpč","ask_for.PF","V",,"pf"
+,,"tilīpt","? ask_for.PST / ask_for.INF","V",,"pst / inf"
 ,,"tillo","gold","N",,
+,,"tilop","ask_for","V",,"npst.3sg"
 ,,"tīr","? SUP / top","? POST / N",,"суперэссив (‘на столе’, ‘сверху’, ‘поверху’)"
-,"verb","tīz","? leave","? V",,
-,"verb","tīž","pull","V",,
+,,"tīz","leave","V",,"npst.3sg"
+,,"tīžd","? pull.PST / pull.INF","V",,"pst / inf"
+,,"tīžǰ","pull.PF","V",,"pf"
 ,,"to","? LIM1 / SUBD3","? PREP / CONJ",,"лимитатив (‘до сих пор’, ‘до Хорога’)"
 ,,"tor","top","N",,
-,"verb","toy","? leave.F/PL","? V",,
-,"verb","tož","pull","V",,
+,,"toyd","leave.PST.F","V",,"pst.f"
+,,"toyǰ","leave.PF.PL","V",,"pf.pl"
+,,"tož","pull","V",,"npst.3sg"
 ,,"tozā","clean","N",,
 ,,"tu","PRN.2SG","PERS",,
-,"verb","tūy","? leave.M.SG","? V",,
+,,"tūyd","leave.PST.M","V",,"pst.m"
+,,"tūyǰ","leave.PF.M","V",,"pf.m"
 ,,"u","? D3.M.SG / D3.M.SG.O","? DEM",,
 ,,"ůd","D1.LOC","DEM.LOC",,
 ,,"ukmand","necessary","N",,
@@ -556,100 +858,183 @@
 ,,"ůn","yes","PRT",,
 ,,"ūvd","seven","NUM",,
 ,,"uz","PRN.1SG","PERS",,
-,"verb","v","? be / PTCL","? V / PRT",,
-,"verb","va","? be.F/PL / PROL / PTCL","? V / POST / PRT",,
-,"verb","vā","? bring","? V",,
-,"verb","vār","? bring","? V",,
-,"verb","vārδ","? be_able","? V",,
-,"verb","vārδe","be_able","V",,
-,"verb","vārδê","be_able","V",,
-,"verb","vārδi","be_able","V",,
-,"verb","vārδī","be_able","V",,
-,"verb","vārδo","be_able","V",,
-,"verb","vārδoδ","be_able","V",,
+,"verb","v","? bring / PTCL","? V / PRT",,
+,,"vad","be.PST.F","V",,"pst.f"
+,,"vārδe","be_able","V",,"npst.3sg"
+,,"vārδêd","be_able.INF","V",,"inf"
+,,"vārδi","be_able","V",,"npst"
+,,"vārδī","be_able","V",,"npst.1sg.sh"
+,,"vārδod","be_able.PST","V",,"pst"
+,,"vārδoδǰ","be_able.PF","V",,"pf"
 ,,"varθ","both","NUM",,
+,,"vay","be","V",,"npst"
 ,,"vaz","goat","N",,
-,"verb","ve","? be","? V",,
+,,"vaδǰ","be.PF.PL","V",,"pf.pl"
+,,"ve","be","V",,"npst.3sg"
 ,,"vegā","evening","N",,
 ,,"vêrʒ","mare","N",,
-,"verb","vi","be","V",,
-,"verb","vī","? bring","? V",,
-,"verb","vīr","bring","V",,
-,,"viray","? find","? V",,
-,,"vire","find","V",,
-,,"virê","find","V",,
-,,"viri","find","V",,
-,,"virī","find","V",,
+,,"vi","be","V",,"npst / npst.3sg"
+,,"vī","be","V",,"npst.1sg.sh"
+,,"vic","be.PF.F","V",,"pf.f"
+,,"vid","be.INF","V",,"inf"
+,,"vīn","tie","V",,"npst.3sg"
+,,"vind","tie","V",,"npst"
+,,"vīnd","tie","V",,"npst"
+,,"viraɣ̌","? break / get_broken","V",,"npst / npst"
+,,"virax̌č","get_broken.PF.PL","V",,"pf.pl"
+,,"virax̌t","get_broken.PST.F","V",,"pst.f"
+,,"viray","find","V",,"npst"
+,,"vire","find","V",,"npst.3sg"
+,,"virêd","find.INF","V",,"inf"
+,,"viri","find","V",,"npst"
+,,"virī","find","V",,"npst.1sg.sh"
+,,"virīɣ̌","break","V",,"npst.3sg"
+,,"virix̌c","get_broken.PF.F","V",,"pf.f"
+,,"virix̌t","? break.INF / get_broken.INF","V",,"inf / inf"
 ,,"virod","brother","N",,
-,,"virū","find","V",,
-,,"virūɣ̌","find","V",,
+,,"viroɣ̌","get_broken","V",,"npst.3sg"
+,,"virūd","find.PST","V",,"pst"
+,,"virūɣ̌ǰ","find.PF","V",,"pf"
+,,"virux̌č","? break.PF / get_broken.PF.M","V",,"pf / pf.m"
+,,"virux̌t","? break.PST / get_broken.PST.M","V",,"pst / pst.m"
+,,"vīs","tie","V",,"npst / npst.3sg"
+,,"vīsč","tie.PF","V",,"pf"
+,,"vīst","tie.INF","V",,"inf"
 ,,"vo","again","PRT",,
 ,,"vorǰ","? horse / stallion","N",,
-,"verb","vu","be.M.SG","V",,
-,"verb","vū","? bring","? V",,
-,"verb","vūɣ̌","bring","V",,
-,"verb","vuδ","be","V",,
+,,"vud","be.PST.M","V",,"pst.m"
+,,"vūsč","tie.PF","V",,"pf"
+,,"vūšč","tie.PF","V",,"pf"
+,,"vūst","tie.PST","V",,"pst"
+,,"vuδǰ","be.PF.M","V",,"pf.m"
+,,"wāf","weave","V",,"npst"
 ,,"wam","D3.F.SG.O","DEM",,
+,,"wārv","boil","V",,"npst"
+,,"warven","boil","V",,"npst"
+,,"warvenč","boil.PF","V",,"pf"
+,,"warvent","? boil.PST / boil.INF","V",,"pst / inf"
 ,,"waxt","time","N",,
 ,,"wax̌t","eight","NUM",,
 ,,"wāδ","D3.PL","DEM",,
 ,,"wef","D3.PL.O","DEM",,
 ,,"wev","D3.PL.O","DEM",,
-,"verb","wêx̌","fall","V",,
-,"verb","weδ","lay","V",,
+,,"wêx̌č","fall.PF","V",,"pf"
+,,"wêx̌t","? fall.PST / fall.INF","V",,"pst / inf"
+,,"weδ","lay","V",,"npst"
+,,"weδd","? lay.PST / lay.INF","V",,"pst / inf"
+,,"weδǰ","lay.PF","V",,"pf"
 ,,"wi","D3.M.SG.O","DEM",,
-,"verb","win","see","V",,
-,"verb","wīn","see","V",,
-,"verb","wirāfc","stand","V",,
-,"verb","wirīv","stand","V",,
-,"verb","wirofc","stand","V",,
-,"verb","wirov","stand.F/PL","V",,
-,"verb","wirūv","? stand / stand.M.SG","V",,
+,,"wīfč","weave.PF","V",,"pf"
+,,"wīft","? weave.PST / weave.INF","V",,"pst / inf"
+,,"win","see","V",,"npst"
+,,"wīn","see","V",,"npst.3sg"
+,,"wīnč","see.PF","V",,"pf"
+,,"wīnt","? see.PST / see.INF","V",,"pst / inf"
+,,"wirāfc","stand","V",,"npst"
+,,"wirīvd","stand.INF","V",,"inf"
+,,"wirīvʒ","stand.PF.F","V",,"pf.f"
+,,"wirofc","stand","V",,"npst.3sg"
+,,"wirovd","stand.PST.F","V",,"pst.f"
+,,"wirovǰ","stand.PF.PL","V",,"pf.pl"
+,,"wirūvd","stand.PST.M","V",,"pst.m"
+,,"wirūvǰ","stand.PF.M","V",,"pf.m"
+,,"wīrvd","? boil.PST / boil.INF","V",,"pst / inf"
+,,"wīrvǰ","boil.PF","V",,"pf"
+,,"wix̌e","open_with_key","V",,"npst.3sg"
+,,"wix̌i","open_with_key","V",,"npst"
+,,"wix̌id","? open_with_key.PST / open_with_key.INF","V",,"pst / inf"
+,,"wix̌iδǰ","open_with_key.PF","V",,"pf"
+,,"wizenč","know.PF","V",,"pf"
+,,"wizent","? know.PST / know.INF","V",,"pst / inf"
+,,"wizůn","know","V",,"npst"
+,,"wizůnt","know.PST","V",,"pst"
+,,"wiδd","lay.PST","V",,"pst"
 ,,"wiδič","bird","N",,
-,"verb","wox̌","fall","V",,
+,,"wof","weave","V",,"npst.3sg"
+,,"worv","boil","V",,"npst.3sg"
+,,"wox̌","fall","V",,"npst"
 ,,"wūvd","seven","NUM",,
+,,"wux","cough","V",,"npst"
+,,"wuxč","cough.PF","V",,"pf"
+,,"wuxt","? cough.PST / cough.INF","V",,"pst / inf"
 ,,"wuz","PRN.1SG","PERS",,
-,"verb","x","? eat","? V",,
-,"verb","xā","? eat","V",,
+,,"wzent","know.PST","V",,"pst"
+,,"wzůn","know","V",,"npst"
+,,"wzůnt","know.PST","V",,"pst"
+,,"x","eat","V",,"npst.2pl.sh"
+,,"xa","eat","V",,"imper"
+,,"xā","eat","V",,"npst.1sg.sh"
 ,,"x̌ab","night","N",,
 ,,"x̌āb","night","N",,
 ,,"x̌ac","water","N",,
-,"verb","xāfc","get_down","V",,
-,"verb","xāfs","get_down","V",,
+,,"xāfc","get_down","V",,"npst / npst.3sg"
+,,"x̌afcen","put_to_bed","V",,"npst"
+,,"x̌afcenč","put_to_bed.PF","V",,"pf"
+,,"x̌afcent","? put_to_bed.PST / put_to_bed.INF","V",,"pst / inf"
+,,"xāfs","get_down","V",,"npst.3sg"
 ,,"xalos","liberated","N",,
-,"verb","xār","? eat / city","? V / N",,
+,,"xamben","lower","V",,"npst"
+,,"xambenč","lower.PF","V",,"pf"
+,,"xambent","? lower.PST / lower.INF","V",,"pst / inf"
+,,"xanben","lower","V",,"npst"
+,,"xanbenč","lower.PF","V",,"pf"
+,,"xanbent","? lower.PST / lower.INF","V",,"pst / inf"
+,"verb","xār","? eat / city","? V / N",,"npst"
 ,,"x̌ār","city","N",,
 ,,"xaraɣ","Kharagh","N",,
 ,,"xato","wrong","N",,
 ,,"xatto","wrong","N",,
-,"verb","xāv","get_down","V",,
+,,"xāvd","? get_down.PST / get_down.INF","V",,"pst / inf"
+,,"xāvǰ","get_down.PF","V",,"pf"
 ,,"xax̌","strong","N",,
 ,,"xay","PTCL","PRT",,
 ,,"xāy","HEZ","PRT",,
+,,"x̌êd","read.INF","V",,"inf"
+,,"x̌êfc","sleep","V",,"npst.3sg"
 ,,"xel","KIND","POST",,"tama xel (‘как вы’)"
-,"verb","x̌êy","read","V",,
+,,"x̌êvd","sleep.INF","V",,"inf"
+,,"x̌êvʒ","sleep.PF.F","V",,"pf.f"
+,,"x̌êyč","read.PF","V",,"pf"
+,,"x̌êyd","? read.PST / read.INF","V",,"pst / inf"
+,,"x̌êyǰ","read.PF","V",,"pf"
+,,"x̌êyt","? read.PST / read.INF","V",,"pst / inf"
 ,,"xez","APUD","POST",,"локализация рядом с или перед ориентиром (перед, пред, при, у, около, возле, к), также личный локатив (прийти к врачу)"
-,"verb","xī","? eat","? V",,
-,"verb","x̌i","? hear","? V",,
-,"verb","x̌in","hear","V",,
-,"verb","x̌īn","hear","V",,
+,,"x̌icay","freeze","V",,"npst / npst.3sg"
+,,"x̌ice","freeze","V",,"npst.3sg"
+,,"x̌icêc","freeze.PF.F","V",,"pf.f"
+,,"x̌icêd","freeze.INF","V",,"inf"
+,,"x̌ici","freeze","V",,"npst"
+,,"x̌icod","freeze.PST","V",,"pst"
+,,"x̌icoδǰ","freeze.PF.M","V",,"pf.m"
+,,"xīd","eat.INF","V",,"inf"
+,,"x̌īd","hear.INF","V",,"inf"
+,,"x̌ikar","search","V",,"npst"
+,,"x̌ikīd","search.INF","V",,"inf"
+,,"x̌ikīr","search","V",,"npst.3sg"
+,,"x̌ikūd","search.PST","V",,"pst"
+,,"x̌ikūɣ̌ǰ","search.PF","V",,"pf"
+,,"x̌in","hear","V",,"npst"
+,,"x̌īn","hear","V",,"npst.3sg"
 ,,"x̌inowari","swimming","N",,
 ,"verb","xīr","? eat / sun","? V / N",,
 ,,"xirs","bear","N",,
 ,,"x̌o","turns_out","PRT",,
+,,"x̌ofc","sleep","V",,"npst"
 ,,"xoɣ̌","six","NUM",,
 ,,"x̌oǰ","fear","N",,
 ,,"xolā","aunt","N",,
 ,,"xoli","empty","N",,
 ,,"xonā","house","N",,
-,"verb","x̌oy","read","V",,
+,,"x̌ovd","sleep.PST","V",,"pst"
+,,"x̌ovǰ","sleep.PF.M","V",,"pf.m"
+,,"x̌oy","read","V",,"npst / npst.3sg / npst.3sg"
 ,,"xoyix̌","wish","N",,
 ,,"xu","? COORD1 / REFL","? CONJ / PRO",,
-,"verb","xū","? eat","? V",,
-,"verb","x̌u","? hear","? V",,
 ,,"xub","good","N",,
 ,,"xubaθ","SELF","PRO",,
-,"verb","xūɣ̌","eat","V",,
+,,"xūd","eat.PST","V",,"pst"
+,,"x̌ud","hear.PST","V",,"pst"
+,,"xūɣ̌ǰ","eat.PF","V",,"pf"
 ,,"xuɣ̌nůn","Shughni","N",,
 ,,"x̌umne","tomorrow","N",,
 ,,"xůnā","house","N",,
@@ -658,16 +1043,15 @@
 ,,"xušbaxt","happy","N",,
 ,,"xušrūy","beautiful","N",,
 ,,"x̌ūvd","milk","N",,
-,"verb","x̌uδ","hear","V",,
+,,"x̌uδǰ","hear.PF","V",,"pf"
 ,,"xūδm","sleep","N",,
 ,,"xuδo","God","N",,
 ,,"xuδowand","God","N",,
 ,,"xuδoy","God","N",,
-,"verb","ya","? come","? V",,
 ,,"yā","D3.F.SG","DEM",,
 ,,"yabor","once","PRT",,
 ,,"yabori","once","PRT",,
-,"verb","yad","come","V",,
+,,"yad","come","V",,"npst"
 ,,"yak","one","NUM",,
 ,,"yakbor","once","PRT",,
 ,,"yakbori","once","PRT",,
@@ -675,11 +1059,12 @@
 ,,"yam","? D1.SG / D3.LOC","? DEM / DEM.LOC",,
 ,,"yāni","that_is","PRT",,
 ,,"yast","? there_is / maybe","? V / PRT",,
-,"verb","yat","come","V",,
-,"verb","yaθ","come","V",,
-,"verb","yê","? carry","? V",,
+,,"yat","? come.PST / come.INF","V",,"pst / inf"
+,,"yatt","come.INF","V",,"inf"
+,,"yaθč","come.PF","V",,"pf"
 ,,"yed","D2.LOC","DEM.LOC",,
-,"verb","yês","? carry","? V",,
+,,"yêd","carry.INF","V",,"inf"
+,,"yês","carry","V",,"npst.3sg"
 ,,"yeso","Jesus","N",,
 ,,"yet","open","N",,
 ,,"yi","? INDEF / one","? PRO / NUM",,
@@ -694,51 +1079,106 @@
 ,"prefix","yik-","EMPH","PRT",,
 ,,"yima","D1.PTCL","DEM",,
 ,,"yīw","one","NUM",,
-,,"yo","? OR / carry","? CONJ / V",,
+,,"yiθč","come.PF","V",,"pf"
+,,"yo","OR","CONJ",,
+,,"yod","carry.PST","V",,"pst"
 ,,"yor","friend","N",,
 ,,"yordam","help","N",,
-,"verb","yos","? carry","? V",,
-,"verb","yoδ","? come / carry / memory","? V / N",,
+,,"yos","carry","V",,"npst"
+,,"yoδ","? come / memory","? V / N",,"npst.3sg"
+,,"yoδǰ","carry.PF","V",,"pf"
 ,,"yu","D3.M.SG","DEM",,
 ,,"yůd","D1.LOC","DEM.LOC",,
 ,,"yūrx̌","bear","N",,
 ,,"yuwa","D3.PTCL.F","DEM",,
 ,,"yuwu","D3.PTCL.M","DEM",,
-,"verb","zê","? take","? V",,
-,"verb","zêx̌","take","V",,
-,,"žêx̌","run","V",,
-,"verb","zêz","take","V",,
-,"verb","zi","? take","? V",,
+,,"z","take","V",,"npst.2pl.sh"
+,,"zê","take","V",,"npst.1sg.sh"
+,,"žêx̌č","run.PF","V",,"pf"
+,,"zêx̌t","take.INF","V",,"inf"
+,,"žêx̌t","? run.PST / run.INF","V",,"pst / inf"
+,,"zêz","take","V",,"npst"
+,,"zi","take","V",,"imper"
+,,"zibad","jump.PST.F","V",,"pst.f"
+,,"ziban","jump","V",,"npst"
+,,"zibaδǰ","jump.PF.PL","V",,"pf.pl"
+,,"ziben","make_jump","V",,"npst"
+,,"zibenč","make_jump.PF","V",,"pf"
+,,"zibent","? make_jump.PST / make_jump.INF","V",,"pst / inf"
+,,"zibic","jump.PF.F","V",,"pf.f"
+,,"zibid","jump.INF","V",,"inf"
+,,"zibīn","jump","V",,"npst.3sg"
 ,,"zibo","back","N",,
+,,"zibud","jump.PST.M","V",,"pst.m"
+,,"zibuδǰ","jump.PF.M","V",,"pf.m"
+,,"zid","sweep","V",,"npst.2pl.sh"
+,,"zīd","? kill.PST / kill.INF","V",,"pst / inf"
+,,"zida","sweep","V",,"npst"
+,,"zidār","sweep","V",,"npst"
+,,"zidī","sweep","V",,"npst.1sg.sh"
+,,"zidīd","sweep.INF","V",,"inf"
+,,"zidīr","sweep","V",,"npst.3sg"
+,,"zidūd","sweep.PST","V",,"pst"
+,,"zidūɣ̌ǰ","sweep.PF","V",,"pf"
+,,"zigaren","drive_away","V",,"npst"
+,,"zigarenč","drive_away.PF","V",,"pf"
+,,"zigarent","? drive_away.PST / drive_away.INF","V",,"pst / inf"
+,,"zigêr","drive_away","V",,"npst"
+,,"zigêrč","drive_away.PF","V",,"pf"
+,,"zigêrt","? drive_away.PST / drive_away.INF","V",,"pst / inf"
 ,,"zimāδ","earth","N",,
+,,"zīn","kill","V",,"npst"
+,,"zinay","wash","V",,"npst"
+,,"zine","wash","V",,"npst.3sg"
+,,"zinêd","wash.INF","V",,"inf"
+,,"zini","wash","V",,"npst"
+,,"zinī","wash","V",,"npst.1sg.sh"
+,,"zinod","wash.PST","V",,"pst"
+,,"zinoδǰ","wash.PF","V",,"pf"
 ,,"žīr","stone","N",,
 ,,"zīrd","yellow","N",,
 ,,"ziryot","child","N",,
-,"verb","žīwǰ","love","V",,
+,,"zīδǰ","kill.PF","V",,"pf"
 ,,"znāčit","this_means","PRT",,
-,"verb","zox̌","take","V",,
-,,"žoz","run","V",,
+,,"zox̌č","take.PF","V",,"pf"
+,,"zox̌t","take.PST","V",,"pst"
+,,"žoz","run","V",,"npst"
 ,,"ʒal","small.F","N",,
 ,,"ʒalik","small.F","N",,
 ,,"ʒul","small.M","N",,
 ,,"ʒulik","small.M","N",,
-,"verb","δa","? give","? V",,
-,"verb","δā","? give","? V",,
+,,"δ","? give / hit","V",,"npst.2pl.sh"
+,,"δa","? give / hit","V",,"imper"
+,,"δā","? give / hit","V",,"npst.1sg.sh"
+,,"δak","lick","V",,"npst / npst.3sg"
+,,"δakt","lick.INF","V",,"inf"
 ,,"δar","far","N",,
-,"verb","δāδ","? give","? V",,
-,"verb","δe","? fall","? V",,
-,"verb","δê","? fall / give","? V",,
-,,"δêd","battle","N",,
-,"verb","δêr","have","V",,
-,"verb","δi","? fall","? V",,
-,"verb","δī","? give","? V",,
+,,"δay","fall_down","V",,"npst"
+,,"δāδ","? give / hit","V",,"npst"
+,,"δe","fall_down","V",,"npst.3sg"
+,,"δêc","fall_down.PF.F","V",,"pf.f"
+,,"δêd","? give / hit.INF / fall_down.INF / battle","? V / N",,"inf / inf"
+,,"δêr","have","V",,"npst"
+,,"δêrt","have.INF","V",,"inf"
+,,"δi","fall_down","V",,"npst"
+,,"δī","? give / hit / fall_down","V",,"npst.3sg / npst.1sg.sh"
+,,"δikč","lick.PF","V",,"pf"
+,,"δikt","? lick.PST / lick.INF","V",,"pst / inf"
 ,,"δis","ten","NUM",,
 ,,"δist","ten","NUM",,
-,"verb","δo","? fall / give","? V",,
+,,"δīvd","pick.INF","V",,"inf"
+,,"δiy","fall_down","V",,"npst"
+,,"δod","? give / hit.PST / fall_down.PST","V",,"pst / pst"
+,,"δok","lick","V",,"npst.3sg"
 ,,"δorg","wood","N",,
-,"verb","δoy","have.F/PL","V",,
-,"verb","δoδ","? fall / give","? V",,
+,,"δoyd","have.PST","V",,"pst"
+,,"δoδǰ","? give / hit.PF / fall_down.PF.M","V",,"pf / pf.m"
 ,,"δu","two","NUM",,
 ,,"δust","hand","N",,
-,"verb","δūy","have.M.SG","V",,
+,,"δův","pick","V",,"npst"
+,,"δůvd","pick.INF","V",,"inf"
+,,"δūvd","pick.PST","V",,"pst"
+,,"δūvǰ","pick.PF","V",,"pf"
+,,"δūyd","have.PST","V",,"pst"
+,,"δūyǰ","have.PF","V",,"pf"
 ,,"δuyůn","two","NUM",,
