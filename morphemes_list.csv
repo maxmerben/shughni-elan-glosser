@@ -16,10 +16,8 @@
 ,"suffix","-aθ","? ADV / INT","? PRT",,"адвербиализатор (‘хорошо’)"
 ,"suffix","-bīr","SUB","POST",,"нижний, под(о), из-под"
 ,"suffix","-bīrīn","SUB","POST",,"нижний, под(о), из-под"
-,"suffix","-c","PF.F/PL","T","< V",
-,"suffix","-č","? PF / PF.M.SG","T","< V",
 ,"suffix","-či","ORIG","N.AFF","< ? N",
-,"suffix","-d","? PST / PRS.3SG / INF","? T / V.AGR / NMLZ","< V",
+,"suffix","-d","PRS.3SG","V.AGR","< V",
 ,"suffix","-dardi","COMP.AT","N.AFF","< ? N","аттенуативный компаратив (‘немного быстрее’)"
 ,"suffix","-di","COMP","N.AFF","< ? N",
 ,"suffix","-dor","HB","N.AFF","< ? N","хабитив (‘имеющий руки’)"
@@ -41,7 +39,6 @@
 ,"suffix","-iǰ","AGN","N.AFF","< ? N","деятель"
 ,"suffix","-ik","DIM","N.AFF","< ? N",
 ,"suffix","-in","? PTCP1 / ADJ","? NMLZ / N.AFF",,"суффикс причастий прош. вр. от перфектной основы"
-,"suffix","-ǰ","? PF / PF.M.SG","T","< V",
 ,"suffix","-ǰa","? P.LOC / CAUSE","POST",,"посессивный локатив (‘у меня, при мне’)"
 ,"suffix","-ǰād","P.LOC","POST",,"посессивный локатив (‘у меня, при мне’)"
 ,"suffix","-ǰāt","CAUSE","POST",,"причина, цель, бенефактив (‘ради науки’)"
@@ -64,7 +61,7 @@
 ,"suffix","-ra","DAT","POST",,"латив (‘в дом’), адресат, реципиент (‘дал/сказал нам’)"
 ,"suffix","-rad","DAT","POST",,"латив (‘в дом’), адресат, реципиент (‘дал/сказал нам’)"
 ,"suffix","-rd","DAT","POST",,"латив (‘в дом’), адресат, реципиент (‘дал/сказал нам’)"
-,"suffix","-t","? PST / PRS.3SG / INF / 2SG / COORD2","? T / V.AGR / NMLZ / CL.AGR / CONJ",,
+,"suffix","-t","? PRS.3SG / 2SG / COORD2","? V.AGR / CL.AGR / CONJ",,
 ,"suffix","-ta","FUT","PRT",,
 ,"suffix","-tā","? COORD3 / TIME2","? CONJ / POST",,"х̌āb-atā (‘ночью’)"
 ,"suffix","-ti","SUP","POST",,"суперэссив (‘на столе’, ‘сверху’, ‘поверху’)"
@@ -94,7 +91,6 @@
 ,"suffix","-yum","? 1SG / PRS.1SG / ORD","? CL.AGR / V.AGR / N.AFF",,
 ,"suffix","-yůn","PL","N.AFF","< ? N",
 ,"suffix","-zor","PLACE","N.AFF","< ? N","mūnzor (‘яблоневый сад’)"
-,"suffix","-ʒ","PF.F/PL","T","< V",
 ,"suffix","-θ","? ADV / INT","? PRT",,"адвербиализатор (‘хорошо’)"
 ,,"ӡul","small.M","N",,
 ,,"a","? VOC","? PRT",,
@@ -123,13 +119,13 @@
 ,,"ancīvd","sew.INF","V",,"inf"
 ,,"ancūvd","sew.PST","V",,"pst"
 ,,"ancūvǰ","sew.PF","V",,"pf"
-,,"andīc","get_up.PF.F","V",,"pf.f"
+,,"andīc","get_up.PF.F/PL","V",,"pf.f"
 ,,"andīd","get_up.INF","V",,"inf"
 ,,"andiz","get_up","V",,"npst"
 ,,"andīz","get_up","V",,"npst.3sg"
 ,,"andiʒ","get_up","V",,"npst"
 ,,"andīʒ","get_up","V",,"npst.3sg"
-,,"andoyd","get_up.PST.F","V",,"pst.f"
+,,"andoyd","get_up.PST.F/PL","V",,"pst.f"
 ,,"andoyǰ","get_up.PF.PL","V",,"pf.pl"
 ,,"andūyd","get_up.PST.M","V",,"pst.m"
 ,,"andūyǰ","get_up.PF.M","V",,"pf.m"
@@ -233,7 +229,7 @@
 ,,"cif","steal","V",,"npst"
 ,,"cifč","steal.PF","V",,"pf"
 ,,"cift","? steal.PST / steal.INF","V",,"pst / inf"
-,,"čīɣ̌ʒ","do.PF.F","V",,"pf.f"
+,,"čīɣ̌ʒ","do.PF.F/PL","V",,"pf.f"
 ,,"čīnč","dig.PF","V",,"pf"
 ,,"čīnt","? dig.PST / dig.INF","V",,"pst / inf"
 ,,"čīr","what","PRO",,
@@ -465,7 +461,7 @@
 ,,"meθ","day","N",,
 ,,"mi","? D1.M.SG.O / CONT2","? DEM / PREP",,"в основном, сочетается с названиями частей тела (mi-ɣêv ‘во рту’)"
 ,,"mīd","die.INF","V",,"inf"
-,,"mīɣ̌ʒ","die.PF.F","V",,"pf.f"
+,,"mīɣ̌ʒ","die.PF.F/PL","V",,"pf.f"
 ,,"minūt","minute","N",,
 ,,"mīr","? die / nobleman","? V / N",,"npst.3sg"
 ,,"mis","ADD2","PRT",,
@@ -475,7 +471,7 @@
 ,,"mizǰ","build.PF","V",,"pf"
 ,,"mīzǰ","build.PF","V",,"pf"
 ,,"mo","? PRN.1SG.O","? PRO",,
-,,"mod","die.PST.F","V",,"pst.f"
+,,"mod","die.PST.F/PL","V",,"pst.f"
 ,,"moɣ̌ǰ","die.PF.PL","V",,"pf.pl"
 ,,"mol","smear","V",,"npst"
 ,,"molč","smear.PF","V",,"pf"
@@ -490,9 +486,9 @@
 ,,"na","NEG","? V.AFF / CONJ / PRT",,
 ,"prefix","nā","QUOT / NEG.Q","PRT",,
 ,"prefix","na-","NEG","V.AFF",,"общий показатель отрицания"
-,,"naɣ̌ǰād","pass.PST.F","V",,"pst.f"
+,,"naɣ̌ǰād","pass.PST.F/PL","V",,"pst.f"
 ,,"naɣ̌ǰāδǰ","pass.PF.PL","V",,"pf.pl"
-,,"naɣ̌ǰīc","pass.PF.F","V",,"pf.f"
+,,"naɣ̌ǰīc","pass.PF.F/PL","V",,"pf.f"
 ,,"naɣ̌ǰīd","? pass.PST.M / pass.INF","V",,"pst.m / inf"
 ,,"naɣ̌ǰīs","pass","V",,"npst"
 ,,"naɣ̌ǰīδǰ","pass.PF.M","V",,"pf.m"
@@ -510,10 +506,10 @@
 ,,"naxčīr","mountain_goat","N",,
 ,,"nax̌ti","go_out","V",,"npst"
 ,,"nax̌tī","go_out","V",,"npst.1sg.sh"
-,,"nax̌tīc","go_out.PF.F","V",,"pf.f"
+,,"nax̌tīc","go_out.PF.F/PL","V",,"pf.f"
 ,,"nax̌tīd","go_out.INF","V",,"inf"
 ,,"nax̌tīz","go_out","V",,"npst.3sg"
-,,"nax̌toyd","go_out.PST.F","V",,"pst.f"
+,,"nax̌toyd","go_out.PST.F/PL","V",,"pst.f"
 ,,"nax̌toyǰ","go_out.PF.PL","V",,"pf.pl"
 ,,"nax̌tūyd","go_out.PST.M","V",,"pst.m"
 ,,"naxtūyǰ","go_out.PF.M","V",,"pf.m"
@@ -537,7 +533,7 @@
 ,,"nimêyǰ","seem.PF","V",,"pf"
 ,,"nimêyt","? seem.PST / seem.INF","V",,"pst / inf"
 ,,"nimoy","seem","V",,"npst / npst.3sg / npst.3sg"
-,,"nīsc","sit.PF.F","V",,"pf.f"
+,,"nīsc","sit.PF.F/PL","V",,"pf.f"
 ,,"nīst","sit.INF","V",,"inf"
 ,,"niviš","write","V",,"npst"
 ,,"nivišč","write.PF","V",,"pf"
@@ -567,7 +563,7 @@
 ,,"nolt","? groan.PST / groan.INF","V",,"pst / inf"
 ,,"nosč","? sit.PF.PL / seat.PF","V",,"pf.pl / pf"
 ,,"nošč","sit.PF.PL","V",,"pf.pl"
-,,"nost","? sit.PST.F / seat.PST","V",,"pst.f / pst"
+,,"nost","? sit.PST.F/PL / seat.PST","V",,"pst.f / pst"
 ,,"noto","lets_say","PRT",,
 ,,"now","nine","NUM",,
 ,,"nů","cry","V",,"npst.3sg"
@@ -631,14 +627,14 @@
 ,,"piršt","? sneeze.PST / sneeze.INF","V",,"pst / inf"
 ,,"pis","GOAL","PREP",,"цель (‘сходи за дровами’)"
 ,,"piš","cat","N",,
-,,"pišad","be_entertained.PST.F","V",,"pst.f"
+,,"pišad","be_entertained.PST.F/PL","V",,"pst.f"
 ,,"pišāw","be_entertained","V",,"npst"
 ,,"pišaδǰ","be_entertained.PF.PL","V",,"pf.pl"
 ,,"pišêw","entertain","V",,"npst"
 ,,"pišêwč","entertain.PF","V",,"pf"
 ,,"pišêwd","? entertain.PST / entertain.INF","V",,"pst / inf"
 ,,"pišêwt","? entertain.PST / entertain.INF","V",,"pst / inf"
-,,"pišic","be_entertained.PF.F","V",,"pf.f"
+,,"pišic","be_entertained.PF.F/PL","V",,"pf.f"
 ,,"pišid","? be_entertained.INF / entertain.INF","V",,"inf / inf"
 ,,"pišů","be_entertained","V",,"npst.3sg"
 ,,"pišud","? be_entertained.PST.M / entertain.PST","V",,"pst.m / pst"
@@ -712,11 +708,11 @@
 ,,"ribīz","put","V",,"npst.3sg"
 ,,"ribūyd","put.PST","V",,"pst"
 ,,"ribūyǰ","put.PF","V",,"pf"
-,,"ricīsc","run_away.PF.F","V",,"pf.f"
+,,"ricīsc","run_away.PF.F/PL","V",,"pf.f"
 ,,"ricīst","run_away.INF","V",,"inf"
 ,,"ricīθ","run_away","V",,"npst"
 ,,"ricošč","run_away.PF.PL","V",,"pf.pl"
-,,"ricost","run_away.PST.F","V",,"pst.f"
+,,"ricost","run_away.PST.F/PL","V",,"pst.f"
 ,,"ricūšč","run_away.PF.M","V",,"pf.m"
 ,,"ricūst","run_away.PST.M","V",,"pst.m"
 ,,"rimay","order","V",,"npst"
@@ -733,12 +729,12 @@
 ,,"rinūx̌t","forget.PST","V",,"pst"
 ,,"ris","stay","V",,"npst"
 ,,"riwax̌č","fly.PF.PL","V",,"pf.pl"
-,,"riwax̌t","fly.PST.F","V",,"pst.f"
+,,"riwax̌t","fly.PST.F/PL","V",,"pst.f"
 ,,"riwāz","fly","V",,"npst"
 ,,"riwêz","make_fly","V",,"npst"
 ,,"riwêzd","? make_fly.PST / make_fly.INF","V",,"pst / inf"
 ,,"riwêzǰ","make_fly.PF","V",,"pf"
-,,"riwix̌c","fly.PF.F","V",,"pf.f"
+,,"riwix̌c","fly.PF.F/PL","V",,"pf.f"
 ,,"riwix̌t","fly.INF","V",,"inf"
 ,,"riwoz","fly","V",,"npst.3sg"
 ,,"riwux̌č","fly.PF.M","V",,"pf.m"
@@ -765,49 +761,50 @@
 ,,"sār","morning","N",,
 ,,"sāraki","morning","N",,
 ,,"sarboz","soldier","N",,
-,,"sat","? go / become.PST.F","V",,"pst.f"
+,,"sat","? go.PST.F/PL / become.PST.F/PL","V",,"pst.f"
+,,"satt","? go.PST.F/PL / become.PST.F/PL","V",,"pst.f"
 ,,"sāw","? go / become","V",,"npst"
 ,,"sawol","question","N",,
 ,,"sawor","astride","N",,
-,,"saδǰ","? go / become.PF.PL","V",,"pf.pl"
+,,"saδǰ","? go.PF.PL / become.PF.PL","V",,"pf.pl"
 ,,"se","three","NUM",,
 ,,"sen","raise","V",,"npst"
 ,,"senč","raise.PF","V",,"pf"
 ,,"sent","? raise.PST / raise.INF","V",,"pst / inf"
 ,,"ši","now","PRT",,
-,,"sic","? go / become.PF.F","V",,"pf.f"
+,,"sic","? go.PF.PL / become.PF.F/PL","V",,"pf.f"
 ,,"šič","now","PRT",,
-,,"sid","? go / become.INF","V",,"inf"
-,,"sidd","? go / become.INF","V",,"inf"
-,,"sifād","climb_up.PST.F","V",,"pst.f"
+,,"sid","? go.INF / become.INF","V",,"inf"
+,,"sidd","? go.INF / become.INF","V",,"inf"
+,,"sifād","climb_up.PST.F/PL","V",,"pst.f"
 ,,"sifān","climb_up","V",,"npst"
 ,,"sifāδǰ","climb_up.PF.PL","V",,"pf.pl"
 ,,"sifen","raise","V",,"npst"
 ,,"sifenč","raise.PF","V",,"pf"
 ,,"sifent","? raise.PST / raise.INF","V",,"pst / inf"
-,,"sifīc","climb_up.PF.F","V",,"pf.f"
+,,"sifīc","climb_up.PF.F/PL","V",,"pf.f"
 ,,"sifīd","? climb_up.PST.M / climb_up.INF","V",,"pst.m / inf"
 ,,"sifīn","climb_up","V",,"npst.3sg"
 ,,"sifīδǰ","climb_up.PF.M","V",,"pf.m"
 ,,"šīg","calf","N",,
 ,,"šīnč","laugh.PF","V",,"pf"
 ,,"šīnt","? laugh.PST / laugh.INF","V",,"pst / inf"
-,,"sit","? go / become.INF","V",,"inf"
-,,"sitt","? go / become.INF","V",,"inf"
+,,"sit","? go.INF / become.INF","V",,"inf"
+,,"sitt","? go.INF / become.INF","V",,"inf"
 ,,"šo","? king","? N",,
 ,,"soat","hour","N",,
 ,,"sof","clear","N",,
 ,,"šoh","? king","? N",,
 ,,"sol","year","N",,
 ,,"soxt","sort","N",,
-,,"soδǰ","? go / become.PF.PL","V",,"pf.pl"
+,,"soδǰ","? go.PF.PL / become.PF.PL","V",,"pf.pl"
 ,,"sů","? go / become","V",,"npst.3sg"
 ,,"šukrat","gratitude","N",,
 ,,"šůn","laugh","V",,"npst.3sg"
-,,"sut","? go / become.PST.M","V",,"pst.m"
-,,"sutt","? go / become.PST.M","V",,"pst.m"
-,,"suδǰ","? go / become.PF.M","V",,"pf.m"
-,,"sūδǰ","? go / become.PF.M","V",,"pf.m"
+,,"sut","? go.PST.M / become.PST.M","V",,"pst.m"
+,,"sutt","? go.PST.M / become.PST.M","V",,"pst.m"
+,,"suδǰ","? go.PF.M / become.PF.M","V",,"pf.m"
+,,"sūδǰ","? go.PF.M / become.PF.M","V",,"pf.m"
 ,,"ta","FUT","PRT",,
 ,,"tā","? FUT","? PRT",,
 ,,"tām","? then","? PRT",,
@@ -827,7 +824,7 @@
 ,,"tez","fast","N",,
 ,,"ti","leave","V",,"npst / imper"
 ,,"tī","leave","V",,"npst.1sg.sh"
-,,"tīc","leave.PF.F","V",,"pf.f"
+,,"tīc","leave.PF.F/PL","V",,"pf.f"
 ,,"tīd","leave.INF","V",,"inf"
 ,,"tilāb","ask_for","V",,"npst"
 ,,"tilābt","ask_for.PST","V",,"pst"
@@ -844,7 +841,7 @@
 ,,"tīžǰ","pull.PF","V",,"pf"
 ,,"to","? LIM1 / SUBD3","? PREP / CONJ",,"лимитатив (‘до сих пор’, ‘до Хорога’)"
 ,,"tor","top","N",,
-,,"toyd","leave.PST.F","V",,"pst.f"
+,,"toyd","leave.PST.F/PL","V",,"pst.f"
 ,,"toyǰ","leave.PF.PL","V",,"pf.pl"
 ,,"tož","pull","V",,"npst.3sg"
 ,,"tozā","clean","N",,
@@ -859,7 +856,7 @@
 ,,"ūvd","seven","NUM",,
 ,,"uz","PRN.1SG","PERS",,
 ,"verb","v","? bring / PTCL","? V / PRT",,
-,,"vad","be.PST.F","V",,"pst.f"
+,,"vad","be.PST.F/PL","V",,"pst.f"
 ,,"vārδe","be_able","V",,"npst.3sg"
 ,,"vārδêd","be_able.INF","V",,"inf"
 ,,"vārδi","be_able","V",,"npst"
@@ -870,26 +867,26 @@
 ,,"vay","be","V",,"npst"
 ,,"vaz","goat","N",,
 ,,"vaδǰ","be.PF.PL","V",,"pf.pl"
-,,"ve","be","V",,"npst.3sg"
+,,"ve","? be","? V",,"npst.3sg"
 ,,"vegā","evening","N",,
 ,,"vêrʒ","mare","N",,
 ,,"vi","be","V",,"npst / npst.3sg"
 ,,"vī","be","V",,"npst.1sg.sh"
-,,"vic","be.PF.F","V",,"pf.f"
+,,"vic","be.PF.F/PL","V",,"pf.f"
 ,,"vid","be.INF","V",,"inf"
 ,,"vīn","tie","V",,"npst.3sg"
 ,,"vind","tie","V",,"npst"
 ,,"vīnd","tie","V",,"npst"
 ,,"viraɣ̌","? break / get_broken","V",,"npst / npst"
 ,,"virax̌č","get_broken.PF.PL","V",,"pf.pl"
-,,"virax̌t","get_broken.PST.F","V",,"pst.f"
+,,"virax̌t","get_broken.PST.F/PL","V",,"pst.f"
 ,,"viray","find","V",,"npst"
 ,,"vire","find","V",,"npst.3sg"
 ,,"virêd","find.INF","V",,"inf"
 ,,"viri","find","V",,"npst"
 ,,"virī","find","V",,"npst.1sg.sh"
 ,,"virīɣ̌","break","V",,"npst.3sg"
-,,"virix̌c","get_broken.PF.F","V",,"pf.f"
+,,"virix̌c","get_broken.PF.F/PL","V",,"pf.f"
 ,,"virix̌t","? break.INF / get_broken.INF","V",,"inf / inf"
 ,,"virod","brother","N",,
 ,,"viroɣ̌","get_broken","V",,"npst.3sg"
@@ -932,9 +929,9 @@
 ,,"wīnt","? see.PST / see.INF","V",,"pst / inf"
 ,,"wirāfc","stand","V",,"npst"
 ,,"wirīvd","stand.INF","V",,"inf"
-,,"wirīvʒ","stand.PF.F","V",,"pf.f"
+,,"wirīvʒ","stand.PF.F/PL","V",,"pf.f"
 ,,"wirofc","stand","V",,"npst.3sg"
-,,"wirovd","stand.PST.F","V",,"pst.f"
+,,"wirovd","stand.PST.F/PL","V",,"pst.f"
 ,,"wirovǰ","stand.PF.PL","V",,"pf.pl"
 ,,"wirūvd","stand.PST.M","V",,"pst.m"
 ,,"wirūvǰ","stand.PF.M","V",,"pf.m"
@@ -993,7 +990,7 @@
 ,,"x̌êfc","sleep","V",,"npst.3sg"
 ,,"xel","KIND","POST",,"tama xel (‘как вы’)"
 ,,"x̌êvd","sleep.INF","V",,"inf"
-,,"x̌êvʒ","sleep.PF.F","V",,"pf.f"
+,,"x̌êvʒ","sleep.PF.F/PL","V",,"pf.f"
 ,,"x̌êyč","read.PF","V",,"pf"
 ,,"x̌êyd","? read.PST / read.INF","V",,"pst / inf"
 ,,"x̌êyǰ","read.PF","V",,"pf"
@@ -1001,7 +998,7 @@
 ,,"xez","APUD","POST",,"локализация рядом с или перед ориентиром (перед, пред, при, у, около, возле, к), также личный локатив (прийти к врачу)"
 ,,"x̌icay","freeze","V",,"npst / npst.3sg"
 ,,"x̌ice","freeze","V",,"npst.3sg"
-,,"x̌icêc","freeze.PF.F","V",,"pf.f"
+,,"x̌icêc","freeze.PF.F/PL","V",,"pf.f"
 ,,"x̌icêd","freeze.INF","V",,"inf"
 ,,"x̌ici","freeze","V",,"npst"
 ,,"x̌icod","freeze.PST","V",,"pst"
@@ -1099,13 +1096,13 @@
 ,,"žêx̌t","? run.PST / run.INF","V",,"pst / inf"
 ,,"zêz","take","V",,"npst"
 ,,"zi","take","V",,"imper"
-,,"zibad","jump.PST.F","V",,"pst.f"
+,,"zibad","jump.PST.F/PL","V",,"pst.f"
 ,,"ziban","jump","V",,"npst"
 ,,"zibaδǰ","jump.PF.PL","V",,"pf.pl"
 ,,"ziben","make_jump","V",,"npst"
 ,,"zibenč","make_jump.PF","V",,"pf"
 ,,"zibent","? make_jump.PST / make_jump.INF","V",,"pst / inf"
-,,"zibic","jump.PF.F","V",,"pf.f"
+,,"zibic","jump.PF.F/PL","V",,"pf.f"
 ,,"zibid","jump.INF","V",,"inf"
 ,,"zibīn","jump","V",,"npst.3sg"
 ,,"zibo","back","N",,
@@ -1156,7 +1153,7 @@
 ,,"δay","fall_down","V",,"npst"
 ,,"δāδ","? give / hit","V",,"npst"
 ,,"δe","fall_down","V",,"npst.3sg"
-,,"δêc","fall_down.PF.F","V",,"pf.f"
+,,"δêc","fall_down.PF.F/PL","V",,"pf.f"
 ,,"δêd","? give / hit.INF / fall_down.INF / battle","? V / N",,"inf / inf"
 ,,"δêr","have","V",,"npst"
 ,,"δêrt","have.INF","V",,"inf"
